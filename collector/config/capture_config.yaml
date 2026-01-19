@@ -1,0 +1,63 @@
+# Простая конфигурация для сбора данных
+
+capture:
+  screen_region:
+    # Координаты окна игры (настраиваются при калибровке)
+    top: 40           # Отступ сверху для заголовка окна
+    left: 0           # Отступ слева
+    width: 1024       # Ширина окна игры
+    height: 768       # Высота окна игры
+    
+  # Настройки частоты захвата
+  fps: 10             # Количество кадров в секунду (рекомендуется 8-12)
+  buffer_size: 1000   # Размер буфера для кадров перед сохранением
+  
+  # Предобработка кадров
+  preprocessing:
+    resize: true
+    target_width: 512   # Ширина после уменьшения
+    target_height: 384  # Высота после уменьшения
+    grayscale: false    # Оставлять цветное изображение для RA2 важно
+    normalize: true     # Нормализовать пиксели (0-1)
+    
+  # Визуализация при записи (опционально)
+  show_preview: false   # Показывать превью захвата (замедляет процесс)
+
+input:
+  record_mouse: true
+  record_keyboard: true
+
+output:
+  format: "hdf5"
+  session_duration: 1800
+
+game:
+  process_name: "gamemd.exe"
+  window_title: "Yuri's Revenge"
+  expected_resolution:
+    width: 1024
+    height: 768
+
+
+logging:
+  level: "INFO"
+  console: true
+
+window_detection:
+  methods:
+    - "window_title"      # Поиск по точному названию окна
+    - "process_name"      # Поиск по имени процесса
+    - "content_analysis"  # Анализ содержимого экрана
+    - "manual"           # Ручной выбор
+  
+  # Параметры для контурного анализа
+  contour_params:
+    min_area: 480000      # 800x600
+    max_area: 2073600     # 1920x1080
+    min_aspect_ratio: 1.2
+    max_aspect_ratio: 2.0
+    color_thresholds:
+      green_hue_range: [40, 80]    # Диапазон зеленого (трава)
+      blue_hue_range: [100, 140]   # Диапазон синего (вода/небо)
+      min_green_ratio: 0.1
+      min_blue_ratio: 0.05

@@ -1,0 +1,49 @@
+# Конфигурация воспроизведения
+
+playback:
+  # Общие настройки
+  default_speed: 1.0
+  auto_find_window: true
+  bring_to_front: true
+  delay_before_start: 5
+  
+  # Настройки мыши
+  mouse:
+    smooth_movement: true
+    movement_delay: 0.01
+    click_delay: 0.05
+    
+  # Настройки клавиатуры
+  keyboard:
+    key_delay: 0.01
+    combo_delay: 0.05
+    
+  # Поведение при ошибках
+  error_handling:
+    continue_on_error: false
+    log_errors: true
+    max_retries: 3
+    
+  # Визуализация
+  visualization:
+    show_progress: true
+    progress_interval: 50
+    show_current_action: false
+
+# Сопоставление клавиш
+key_mapping:
+  # Примеры специальных клавиш
+  'ctrl': 'ctrl'
+  'alt': 'alt'
+  'shift': 'shift'
+  'enter': 'enter'
+  'space': 'space'
+  'esc': 'esc'
+  
+  # Клавиши Red Alert 2
+  'q': 'q'  # Квиксев
+  'h': 'h'  # Домой
+  't': 't'  # Техздание
+  'y': 'y'  # Казармы
+  'a': 'a'  # Войска
+  'd': 'd'  # Развернуть

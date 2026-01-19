@@ -1,0 +1,13 @@
+bottom: 932
+height: 807
+hwnd: 3802034
+left: 440
+method: window_title
+rect: !!python/tuple
+- 440
+- 125
+- 1480
+- 932
+right: 1480
+top: 125
+width: 1040

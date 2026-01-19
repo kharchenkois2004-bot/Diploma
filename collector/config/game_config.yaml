@@ -1,0 +1,24 @@
+game:
+  name: "Red Alert 2 - Yuri's Revenge"
+  process_name: "gamemd.exe"
+  window_title: "Yuti's Revenge"
+  
+capture:
+  screen_region:
+    top: 40      # Отступ сверху (заголовок окна)
+    left: 0
+    width: 1024
+    height: 768
+  fps: 30        # Частота захвата (кадров в секунду)
+  
+input:
+  record_mouse: true
+  record_keyboard: true
+  mouse_events:
+    - "move"
+    - "click"
+    - "scroll"
+  keyboard_events:
+    - "press"
+    - "release"
+    
