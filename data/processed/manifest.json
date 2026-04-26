@@ -1,0 +1,81 @@
+{
+  "total_sessions": 7,
+  "target_size": [
+    256,
+    256
+  ],
+  "normalize": true,
+  "keys_vocab_size": 20,
+  "sessions": [
+    {
+      "session_id": "20260116_195025",
+      "num_frames": 629,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    },
+    {
+      "session_id": "20260116_201214",
+      "num_frames": 90,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    },
+    {
+      "session_id": "20260116_201712",
+      "num_frames": 91,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    },
+    {
+      "session_id": "20260116_201950",
+      "num_frames": 75,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    },
+    {
+      "session_id": "20260116_202943",
+      "num_frames": 733,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    },
+    {
+      "session_id": "20260116_205130",
+      "num_frames": 275,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    },
+    {
+      "session_id": "20260116_223844",
+      "num_frames": 430,
+      "target_size": [
+        256,
+        256
+      ],
+      "normalized": true,
+      "num_keys": 20
+    }
+  ]
+}
